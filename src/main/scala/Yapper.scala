@@ -1,12 +1,14 @@
 object Yapper {
 
-  val greeting:String=""
-  val farewell:String=""
+  val greeting: String = "Hello"
+  val farewell: String = "Goodbye"
+
   def main(args: Array[String]): Unit = {
-    println("Hello my fellow memeros")
+    say(greeting)
+    say(farewell)
   }
 
   def say(something:String):Unit={
-
+    println(something)
   }
 }
